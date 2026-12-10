@@ -1,0 +1,12 @@
+# Artefactos de compilación (se regeneran con compilar.sh / compilar-windows.bat)
+linux-java/build/
+linux-java/buscador.jar
+windows-dotnet/**/bin/
+windows-dotnet/**/obj/
+windows-dotnet/publish/
+*.zip
+resultados/
+__pycache__/
+.tmp-opencode/
+
+prueba-export.csv

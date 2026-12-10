@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Versión para Windows (.NET 8 LTS). En Linux/macOS también compila,
+    lo que permite probarla en cualquier sitio con:
+      dotnet run desde la carpeta del proyecto
+    RollForward=LatestMajor permite que una máquina con solo .NET 10
+    (como el equipo de desarrollo) ejecute la build de .NET 8 sin
+    reinstalar nada. En Windows basta con el runtime de .NET 8.
+  -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RollForward>LatestMajor</RollForward>
+    <AssemblyName>BuscadorGuardiaCivilQui</AssemblyName>
+    <RootNamespace>BuscadorGuardiaCivilQui</RootNamespace>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+</Project>

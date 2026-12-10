@@ -1,0 +1,47 @@
+name: release
+# Al crear una etiqueta vX.Y.Z (git tag v1.0.0 && git push origin v1.0.0)
+# se publica un ZIP con: jar de Java, .exe de Windows, datos y docs/4 idiomas.
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: '8.0.x' }
+      - name: Pruebas
+        run: |
+          chmod +x probar-todo.sh linux-java/*.sh windows-dotnet/probar.sh herramientas/*.py
+          ./probar-todo.sh
+      - name: Empaquetar ZIP de la release
+        run: |
+          ./linux-java/compilar.sh
+          # El .exe va en paquete/windows/publish/: es la ruta que buscan
+          # ejecutar-windows.bat / compilar-windows.bat (si no, el .bat del
+          # ZIP no encontraria el ejecutable). Las fuentes van en
+          # paquete/windows/BuscadorGuardiaCivilQui/, la subcarpeta que
+          # espera compilar-windows.bat, para que el ZIP compile tal cual.
+          dotnet publish windows-dotnet/BuscadorGuardiaCivilQui/BuscadorGuardiaCivilQui.csproj \
+            -c Release -r win-x64 --self-contained false -o paquete/windows/publish
+          mkdir -p paquete/java paquete/datos paquete/docs paquete/windows/BuscadorGuardiaCivilQui
+          cp linux-java/buscador.jar paquete/java/
+          cp datos/contactos.csv datos/contactos.json paquete/datos/
+          cp README.md paquete/ && cp docs/*.md paquete/docs/
+          cp -r linux-java/src linux-java/*.sh paquete/java/ 2>/dev/null || true
+          mkdir -p paquete/windows-src
+          cp windows-dotnet/BuscadorGuardiaCivilQui/*.cs windows-dotnet/BuscadorGuardiaCivilQui/*.csproj paquete/windows-src/
+          cp windows-dotnet/BuscadorGuardiaCivilQui/*.cs windows-dotnet/BuscadorGuardiaCivilQui/*.csproj paquete/windows/BuscadorGuardiaCivilQui/
+          cp windows-dotnet/*.bat paquete/windows/ 2>/dev/null || true
+          ZIP="paginas-amarillas-guardia-civil-quintana-de-la-serena-${GITHUB_REF_NAME}.zip"
+          python3 -c "import shutil,sys; shutil.make_archive(sys.argv[1][:-4],'zip','paquete')" "$ZIP"
+          ls -lh "$ZIP"
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: paginas-amarillas-guardia-civil-quintana-de-la-serena-*.zip
+          generate_release_notes: true

@@ -1,0 +1,32 @@
+name: mirror-a-gitlab
+# Empuje GitHub -> GitLab (una mitad del espejo bidireccional; ver docs/MIRROR.md).
+# La otra mitad es el trabajo "mirror-a-github" de .gitlab-ci.yml.
+# Requiere el secreto GITLAB_MIRROR_TOKEN (PAT de GitLab con scope write_repository/api).
+# Es seguro frente a bucles: si GitLab ya tiene esos commits, push responde
+# "Everything up-to-date" y no se dispara nada nuevo en destino.
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+concurrency:
+  # Serializa los runs de espejo: push de main y de etiqueta a la vez
+  # empujaban las mismas etiquetas y GitLab rechazaba la segunda.
+  group: mirror-a-gitlab
+  cancel-in-progress: false
+jobs:
+  espejar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Push a GitLab (ramas y etiquetas)
+        env:
+          TOK: ${{ secrets.GITLAB_MIRROR_TOKEN }}
+        run: |
+          if [ -z "$TOK" ]; then echo "::warning::Falta el secreto GITLAB_MIRROR_TOKEN; espejo omitido."; exit 0; fi
+          git remote add gitlab "https://oauth2:${TOK}@gitlab.com/BENDER_5000/paginas-amarillas-guardia-civil-quintana-de-la-serena.git"
+          git push gitlab --all
+          # Si una ejecucion paralela ya subio las etiquetas, esta se
+          # rechaza con "already exists": no es un error real del espejo.
+          git push gitlab --tags || echo "Etiquetas ya presentes en GitLab (subidas por otro run concurrente)."
+          echo "Espejo GitHub -> GitLab hecho: $(git rev-parse --short HEAD)"

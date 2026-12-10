@@ -1,0 +1,48 @@
+name: mirror-desde-gitlab
+# Espejo GitLab -> GitHub por sondeo (polling) cada 10 minutos.
+#
+# Por que existe este workflow ademas del trabajo de GitLab CI:
+#  - El "pull mirror" nativo de GitLab y el `ci_quota_exceeded` pueden
+#    dejar sin efecto la via GitLab->GitHub (observado 2026-12-10:
+#    pipelines de GitLab en failed/ci_quota_exceeded).
+#  - Este sondeo desde GitHub Actions no consume cuota de GitLab CI:
+#    GitLab es publico para fetch, y el push a GitHub usa el token
+#    automatico del checkout. Si GitLab CI recupera cuota, su trabajo
+#    "mirror-a-github" hara lo mismo y este sondeo dira "al dia".
+#
+# Anti-bucles: solo empuja si GitLab va por delante en fast-forward.
+# Cuando espeje un commit a GitHub, mirror-a-gitlab lo devolvera a
+# GitLab y alli respondera "Everything up-to-date": la cadena termina.
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write   # sin esto, github-actions[bot] recibe 403 al empujar a main
+concurrency:
+  group: mirror-desde-gitlab
+  cancel-in-progress: false
+jobs:
+  sondear:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Comparar GitHub (HEAD) con GitLab (main)
+        run: |
+          git remote add gitlab https://gitlab.com/BENDER_5000/paginas-amarillas-guardia-civil-quintana-de-la-serena.git
+          git fetch --no-tags gitlab main
+          GH_SHA=$(git rev-parse HEAD)
+          GL_SHA=$(git rev-parse FETCH_HEAD)
+          echo "GitHub HEAD : $GH_SHA"
+          echo "GitLab  main: $GL_SHA"
+          if [ "$GH_SHA" = "$GL_SHA" ]; then
+            echo "Al dia: ambos repositorios tienen el mismo commit."
+          elif git merge-base --is-ancestor "$GH_SHA" "$GL_SHA"; then
+            echo "GitLab va por delante: empujando a GitHub (fast-forward)..."
+            git push origin "$GL_SHA:main"
+            echo "Espejo GitLab -> GitHub hecho: $GL_SHA"
+          else
+            echo "::error::Historias divergentes GitHub/GitLab. Resuelve con un merge local (ver docs/MIRROR.md)."
+            exit 1
+          fi
