@@ -15,7 +15,9 @@
       "direccion": "Pza. de la Ermita 72|06450 Quintana de la Serena (Badajoz)",
       "horario": "",
       "notas": "Dirección, teléfono y correo según el directorio oficial de teléfonos y direcciones de las unidades de la Guardia Civil (unidad PUESTO-DE-QUINTANA-DE-LA-SERENA), consultado el 2026-12-10. La Guardia Civil atiende directamente en el 062 las 24 horas",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "S02",
@@ -27,7 +29,9 @@
       "direccion": "Pza. de la Ermita 72|06450 Quintana de la Serena (Badajoz)",
       "horario": "",
       "notas": "Atención presencial en el puesto indicado en S01. Ante una urgencia o si hay violencia llama al 062 o al 112. Datos del directorio oficial de la Guardia Civil, consultado el 2026-12-10",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "S03",
@@ -39,7 +43,9 @@
       "direccion": "Pza. de la Ermita 72|06450 Quintana de la Serena (Badajoz)",
       "horario": "",
       "notas": "Sin línea directa separada publicada en el directorio consultado: contacta con la unidad local (S01) y ante una urgencia usa el 062 (24 horas) o el 112",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "S04",
@@ -51,7 +57,9 @@
       "direccion": "Pza. de la Ermita 72|06450 Quintana de la Serena (Badajoz)",
       "horario": "",
       "notas": "Sin destacamento de tráfico (DESTO) local publicado en el directorio consultado para esta localidad: los asuntos de tráfico se canalizan a través de la unidad local (S01). Ante una urgencia en carretera llama al 062 o al 112",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "S05",
@@ -63,7 +71,9 @@
       "direccion": "Atención telemática",
       "horario": "",
       "notas": "Trámites de armas y explosivos con identificación en la Sede Electrónica de la Guardia Civil. Sin dirección de Intervención de Armas local publicada en las fuentes consultadas para esta localidad",
-      "fuente": "https://sede.guardiacivil.gob.es/"
+      "fuente": "https://sede.guardiacivil.gob.es/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S06",
@@ -75,7 +85,9 @@
       "direccion": "Desde cualquier teléfono en España",
       "horario": "24 horas los 365 días",
       "notas": "La Guardia Civil atiende directamente en el 062 las 24 horas. En una emergencia general también puedes llamar al 112",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S07",
@@ -87,7 +99,9 @@
       "direccion": "En toda España",
       "horario": "",
       "notas": "Para emergencias que requieran policía, bomberos o servicios sanitarios urgentes",
-      "fuente": "https://administracion.gob.es/"
+      "fuente": "https://administracion.gob.es/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S08",
@@ -99,7 +113,9 @@
       "direccion": "Web: https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/",
       "horario": "",
       "notas": "Busca aquí la unidad de Quintana de la Serena y cualquier otro puesto por provincia. Es la fuente oficial para comprobar teléfonos y direcciones postales",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S09",
@@ -111,7 +127,9 @@
       "direccion": "Web: https://web.guardiacivil.es/es/",
       "horario": "",
       "notas": "Información institucional, trámites, denuncias, armas y consejos de seguridad. Comprueba cada trámite en el apartado correspondiente",
-      "fuente": "https://web.guardiacivil.es/es/"
+      "fuente": "https://web.guardiacivil.es/es/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S10",
@@ -123,7 +141,9 @@
       "direccion": "Web: https://sede.guardiacivil.gob.es/",
       "horario": "",
       "notas": "Procedimientos como armas y explosivos, denuncia telemática cuando procede y protección de datos. El acceso requiere identificación con Cl@ve según el portal oficial",
-      "fuente": "https://sede.guardiacivil.gob.es/"
+      "fuente": "https://sede.guardiacivil.gob.es/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S11",
@@ -135,7 +155,9 @@
       "direccion": "Atención telemática",
       "horario": "",
       "notas": "Correo de consultas e información general publicado en la página oficial de contacto. Para información general también está el 900 101 062 gratuito",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "S12",
@@ -147,7 +169,9 @@
       "direccion": "Atención telefónica y telemática",
       "horario": "",
       "notas": "Canal de quejas y sugerencias publicado en la página oficial de contacto de la Guardia Civil. Fax 900 102 062",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "S13",
@@ -159,7 +183,9 @@
       "direccion": "",
       "horario": "",
       "notas": "Servicio nacional de información y asesoramiento. No es un teléfono del puesto de Quintana de la Serena. En peligro inmediato llama al 062 o al 112",
-      "fuente": "https://web.guardiacivil.es/es/"
+      "fuente": "https://web.guardiacivil.es/es/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S14",
@@ -171,7 +197,9 @@
       "direccion": "En toda España",
       "horario": "",
       "notas": "Teléfono general de información de la Administración (060). No es un número de la Guardia Civil de Quintana de la Serena",
-      "fuente": "https://administracion.gob.es/"
+      "fuente": "https://administracion.gob.es/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S15",
@@ -183,7 +211,9 @@
       "direccion": "Web: https://sede.guardiacivil.gob.es/ (y portal oficial)",
       "horario": "",
       "notas": "El portal oficial enlaza la cita previa para denuncias y la sede ofrece la denuncia telemática cuando procede. Si hay urgencia o violencia acude al puesto (S01) o llama al 062 o al 112",
-      "fuente": "https://web.guardiacivil.es/es/"
+      "fuente": "https://web.guardiacivil.es/es/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S16",
@@ -195,7 +225,9 @@
       "direccion": "Atención telemática",
       "horario": "",
       "notas": "Correo para el ejercicio de derechos de protección de datos publicado en la página oficial de contacto de la Guardia Civil",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "S17",
@@ -207,7 +239,9 @@
       "direccion": "Atención telemática",
       "horario": "",
       "notas": "Correo de prensa publicado en la página oficial de contacto. Es un canal general, no un teléfono del puesto de Quintana de la Serena",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "S18",
@@ -219,7 +253,9 @@
       "direccion": "Web: https://web.guardiacivil.es/es/",
       "horario": "",
       "notas": "Apartados de colaboración ciudadana y de tu seguridad en el portal oficial (prevención de robos, mascotas, personas mayores, uso de internet y viajes). Consulta el contenido actualizado allí",
-      "fuente": "https://web.guardiacivil.es/es/"
+      "fuente": "https://web.guardiacivil.es/es/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S19",
@@ -231,7 +267,9 @@
       "direccion": "Derivación desde el puesto local de Quintana de la Serena a las unidades que correspondan",
       "horario": "",
       "notas": "Referencia por cargo para violencia de género o doméstica y menores: el puesto deriva a las unidades especializadas. En peligro inmediato llama al 062 o al 112",
-      "fuente": "https://web.guardiacivil.es/es/"
+      "fuente": "https://web.guardiacivil.es/es/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "S20",
@@ -243,7 +281,9 @@
       "direccion": "Desde cualquier teléfono en España",
       "horario": "",
       "notas": "Servicio general de información de la Guardia Civil, no exclusivo de Quintana de la Serena",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "P01",
@@ -255,7 +295,9 @@
       "direccion": "Pza. de la Ermita 72|06450 Quintana de la Serena (Badajoz)",
       "horario": "",
       "notas": "Persona de referencia por su cargo. Nombre personal no publicado en las fuentes consultadas (2026-12-10): no se inventa ninguno. Dirígete a la unidad a través del 062 o del teléfono local publicado",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "P02",
@@ -267,7 +309,9 @@
       "direccion": "Pza. de la Ermita 72|06450 Quintana de la Serena (Badajoz)",
       "horario": "",
       "notas": "Referencia por cargo para denuncias y atención presencial, canalizada por el puesto. Nombre personal no publicado en las fuentes consultadas",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "P03",
@@ -279,7 +323,9 @@
       "direccion": "Pza. de la Ermita 72|06450 Quintana de la Serena (Badajoz)",
       "horario": "",
       "notas": "Referencia por cargo para asuntos de tráfico canalizados por la unidad local. Nombre personal no publicado en las fuentes consultadas. Ante una urgencia usa el 062 o el 112",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "P04",
@@ -291,7 +337,9 @@
       "direccion": "Atención telefónica y telemática",
       "horario": "",
       "notas": "Referencia por cargo del canal general de información. Nombre personal no publicado en las fuentes consultadas",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "P05",
@@ -303,7 +351,9 @@
       "direccion": "Pza. de la Ermita 72|06450 Quintana de la Serena (Badajoz)",
       "horario": "",
       "notas": "Referencia por cargo para trámites de armas canalizada por el puesto y la Sede Electrónica. Nombre personal no publicado en las fuentes consultadas ni dirección de Intervención local publicada",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "P06",
@@ -315,7 +365,9 @@
       "direccion": "Derivación desde el puesto local de Quintana de la Serena a las unidades que correspondan",
       "horario": "",
       "notas": "Referencia por cargo para violencia de género o doméstica y menores: el puesto deriva a las unidades especializadas. En peligro inmediato llama al 062 o al 112. Nombre personal no publicado en las fuentes consultadas",
-      "fuente": "https://web.guardiacivil.es/es/"
+      "fuente": "https://web.guardiacivil.es/es/",
+      "linkedin": "",
+      "email_verificacion": "sin_correo_publicado"
     },
     {
       "id": "P07",
@@ -327,7 +379,9 @@
       "direccion": "Pza. de la Ermita 72|06450 Quintana de la Serena (Badajoz)",
       "horario": "",
       "notas": "Referencia operativa por cargo del puesto territorial, sin nombre publicado. Ante una urgencia usa el 062 o el 112, no este teléfono de oficina",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/directorio-de-telefonos-y-direcciones/PUESTO-DE-QUINTANA-DE-LA-SERENA/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     },
     {
       "id": "P08",
@@ -339,7 +393,9 @@
       "direccion": "Atención telemática",
       "horario": "",
       "notas": "Referencia por cargo del buzón general de consultas publicado en la página oficial de contacto. Nombre personal no publicado en las fuentes consultadas",
-      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/"
+      "fuente": "https://web.guardiacivil.es/es/colaboracion/atencionciudadano_1/",
+      "linkedin": "https://www.linkedin.com/company/dggc",
+      "email_verificacion": "ok_mx"
     }
   ]
 }
